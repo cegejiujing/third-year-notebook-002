@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="四十道生活小事，看看住到第三年，你最想保留的是什么。">
-<meta property="og:title" content="住到第三年 · 测个究竟">
+<meta property="og:title" content="住到第三年 · 别处来信">
 <meta property="og:description" content="四十道生活小事，看看住到第三年，你最想保留的是什么。">
 <link rel="icon" href="data:,">
-<title>住到第三年 · 测个究竟</title>
+<title>住到第三年 · 别处来信</title>
 <style>
 /* cgjj-premium 1.0.0 · MIT-style internal use · procedural assets only */
 /* cgjj-premium · tokens. Each issue overrides these on its own root. */
@@ -896,7 +896,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </head>
 <body>
 <main class="cg-paper cg-sheet">
-  <header>测个究竟　／　城市手记</header>
+  <header>别处来信　／　城市手记</header>
   <article id="app"></article>
 </main>
 <script>
@@ -1313,7 +1313,7 @@ function showResult() {
     seal: '手记',
     skipLabel: '跳过',
     className: 'rite-002',
-    faceA: '<div class="rite-label" aria-hidden="true"><b>测个究竟</b><span>城市手记</span></div>',
+    faceA: '<div class="rite-label" aria-hidden="true"><b>别处来信</b><span>城市手记</span></div>',
     faceB: '<div class="rite-lines" aria-hidden="true"></div>',
     onOpen() {
       if (CGJJPremium.reducedMotion()) return;
@@ -1346,7 +1346,7 @@ let postcardReady = false;
 let tooth;
 let pendingPost;
 const postcardMaterials = Promise.allSettled([
-  document.fonts.load('700 48px ' + postcardSerif, '住到第三年测个究竟'),
+  document.fonts.load('700 48px ' + postcardSerif, '住到第三年别处来信'),
   CGJJPremium.canvas.loadTooth(),
 ]).then(([, texture]) => {
   if (texture.status === 'fulfilled') tooth = texture.value;
@@ -1459,7 +1459,7 @@ function drawPostcard(post, heading, entryText) {
   g.font = '600 22px monospace';
   g.fillText('城市手记', left, footerY + 53);
   api.drawSeal(g, {
-    x: right - 66, y: footerY + 24, size: 66, text: '测个究竟',
+    x: right - 66, y: footerY + 24, size: 66, text: '别处来信',
     font: postcardSerif, weight: 700, color: '#a44730', rotate: -2,
   });
 
